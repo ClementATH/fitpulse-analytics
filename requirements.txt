@@ -1,0 +1,8 @@
+pandas>=2.1.0
+numpy>=1.26.0
+duckdb>=1.1.0
+requests>=2.31.0
+streamlit>=1.39.0
+plotly>=5.18.0
+python-dotenv>=1.0.0
+pytest>=7.4.0
